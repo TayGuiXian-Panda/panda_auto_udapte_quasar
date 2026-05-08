@@ -1,0 +1,19 @@
+{
+  "name": "panda_auto_udapte_quasar",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TayGuiXian-Panda/panda_auto_udapte_quasar.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TayGuiXian-Panda/panda_auto_udapte_quasar/issues"
+  },
+  "homepage": "https://github.com/TayGuiXian-Panda/panda_auto_udapte_quasar#readme",
+  "description": ""
+}
